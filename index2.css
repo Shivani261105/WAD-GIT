@@ -1,0 +1,11 @@
+.box{
+    background-color: blueviolet;
+    height: 200px ;
+    width: 300px;
+    border: 2px solid black;
+    /* position: static; */
+    /* position: absolute; */
+    /* position: relative; */
+    position: fixed;
+
+}

@@ -1,0 +1,69 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+
+
+
+.box{
+    height: 120px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 2em;
+    color: whitesmoke;
+    font-weight: bold;
+    transition: transform 0.3s;
+    
+}
+
+.box.rotate:hover{
+    transform: rotate(90deg);
+    background-color: blueviolet;
+   background-image: url("rose.png");
+   background-size: cover;
+}
+
+.box.scale:hover{
+    transform: scale(1.3);
+    background-color: blueviolet;
+   background-image: url("rose.png");
+   background-size: cover;
+   text-shadow: 2px 2px 4px black;
+   border: 2px solid green;
+
+}
+
+.box.translate:hover{
+    transform: translate(-20px);
+    background-color: blueviolet;
+    background-image: url("rose.png");
+    background-size: cover;
+    text-shadow: 2px 2px 4px black;
+    border: 2px solid green;
+    box-shadow: 0 4px 8px greenyellow;
+    
+}
+
+.box.skew:hover{
+    transform: skew(20deg,10deg);
+    background-color: blueviolet;
+    background-image: url("rose.png");
+    background-size: cover;
+    text-shadow: 2px 2px 4px black;
+    border: 2px solid green;
+    box-shadow: 0 4px 8px greenyellow;
+    
+}
+
+.box.combined:hover{
+    transform: rotate(20deg) scale(1.2) translate(10px,-20px);
+    background-color: brown;
+}
